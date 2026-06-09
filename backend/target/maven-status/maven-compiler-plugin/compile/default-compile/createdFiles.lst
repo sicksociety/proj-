@@ -1,0 +1,12 @@
+com/scanner/config/RabbitMQConfig.class
+com/scanner/model/ScanTask.class
+com/scanner/model/ScanVerdict.class
+com/scanner/BackendApplication.class
+com/scanner/queue/ScanQueueProducer.class
+com/scanner/repository/ScanTaskRepository.class
+com/scanner/service/PdfReportService.class
+com/scanner/service/DockerScannerService.class
+com/scanner/controller/ScanController.class
+com/scanner/model/ScanStatus.class
+com/scanner/model/ScanStats.class
+com/scanner/queue/ScanQueueConsumer.class

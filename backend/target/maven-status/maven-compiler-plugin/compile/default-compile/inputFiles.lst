@@ -1,0 +1,12 @@
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/model/ScanStats.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/service/DockerScannerService.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/queue/ScanQueueProducer.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/service/PdfReportService.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/config/RabbitMQConfig.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/model/ScanVerdict.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/model/ScanStatus.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/repository/ScanTaskRepository.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/BackendApplication.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/model/ScanTask.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/controller/ScanController.java
+/home/sicksociety/tekup/proj/backend/src/main/java/com/scanner/queue/ScanQueueConsumer.java
